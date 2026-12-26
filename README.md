@@ -1,3 +1,5 @@
+![Biosafety and laboratory validation](assets/banner.webp)
+
 # Bio-tech
 
 Hi, I am Jimmy Huygen, a biotechnology graduate based in Limburg, Belgium. This repository collects my work and interests in the biotechnology industry, laboratory quality, biohacking and longevity.
