@@ -1,21 +1,21 @@
 # Security Policy
 
-## Supported Versions
+This is a personal, private project. It is not production software and it has no supported releases or versions.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+## Reporting a security issue
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+If you find a security issue in this repository — for example accidentally committed credentials, personal data, or other sensitive information — please contact the repository owner privately through GitHub instead of opening a public issue with the sensitive details.
 
-## Reporting a Vulnerability
+Please include:
 
-Use this section to tell people how to report a vulnerability.
+- where you found the issue (file and, if relevant, commit),
+- what kind of information or risk is involved, without copying the sensitive value itself, and
+- when you noticed it.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+The owner will review the report and remove or rotate any exposed credentials or data as needed.
+
+## Good practice for this repository
+
+- Never commit passwords, API keys, tokens, or private keys.
+- Keep personal data and confidential documents out of the repository unless they are meant to be stored here.
+- If a secret is committed by mistake, treat it as exposed: revoke or rotate it first, then clean up the repository history.
