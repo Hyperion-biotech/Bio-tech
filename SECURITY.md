@@ -1,6 +1,6 @@
 # Security Policy
 
-This is a personal, private project. It is not production software and it has no supported releases or versions.
+This is a personal project. It is not production software and it has no supported releases or versions.
 
 ## Reporting a security issue
 
