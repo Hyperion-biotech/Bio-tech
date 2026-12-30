@@ -2,7 +2,7 @@
 
 # Bio-tech
 
-Hi, I am Jimmy Huygen, a biotechnology graduate based in Limburg, Belgium. This repository collects my work and interests in the biotechnology industry, laboratory quality, biohacking and longevity.
+Hi, I am a biotechnology graduate based in Limburg, Belgium. This repository collects my work and interests in the biotechnology industry, laboratory quality, biohacking and longevity.
 
 I hold a professional bachelor's degree in Agro- and Biotechnology from PXL Diepenbeek (specialisation: Biotechnology, cell and gene technology track, 2026). I made a deliberate career switch into biotechnology after working in logistics since 2000 — as a stock controller with my current employer since 2017 — taking time credit to complete the degree.
 
