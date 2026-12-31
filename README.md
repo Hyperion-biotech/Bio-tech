@@ -10,6 +10,7 @@ I hold a professional bachelor's degree in Agro- and Biotechnology from PXL Diep
 
 - `Validatie doc BSL lvl 2.odt` — a Dutch-language model validation protocol for a clinical laboratory at containment level L2/BSL-2 (VAL-L2-001), covering risk assessment, DQ/IQ/OQ/PQ qualification, cleaning and disinfection, deviation management and release criteria, with references to the Belgian biosafety guidelines.
 - [`Validation document BSL level 2 (EN).md`](Validation%20document%20BSL%20level%202%20(EN).md) — the same validation protocol in English, readable directly on GitHub.
+- [`validation-document-bsl-level-2-materials-and-methods.md`](validation-document-bsl-level-2-materials-and-methods.md) — Materials & Methods sheet for the VAL-L2-001 validation protocol.
 - [`Validatie doc BSL lvl 2 (NL).pdf`](Validatie%20doc%20BSL%20lvl%202%20(NL).pdf) and [`Validation document BSL level 2 (EN).pdf`](Validation%20document%20BSL%20level%202%20(EN).pdf) — the validation protocol as downloadable PDFs, in Dutch and English.
 
 ## Experience and training

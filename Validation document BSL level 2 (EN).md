@@ -8,6 +8,8 @@ The designation "level 2 — medium safety hazard" is not sufficient to establis
 
 This document is a protocol: it describes what must be checked and how it is assessed. It is not proof that the room has already been validated. For that, the checks must be performed, the results recorded, and the room released by the competent responsible persons.
 
+Materials & Methods sheet: [validation-document-bsl-level-2-materials-and-methods.md](validation-document-bsl-level-2-materials-and-methods.md)
+
 ## 1. Document details
 
 | Item | To be completed |
